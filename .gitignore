@@ -1,0 +1,61 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Type checking / lint caches
+.mypy_cache/
+.ruff_cache/
+.pyre/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Training artifacts / checkpoints
+check_points/
+lightning_logs/
+
+# Generated results
+*.csv
+*.tsv
+*.out
+*.tmp
+
+# Local data artifacts
+.data/
+
+# Large raw datasets
+physionet.org/
+data/
+
+# Model weights
+*.ckpt
+*.pth
+*.pt
+*.bin
+
+# Misc
+*.swp
+*.swo
